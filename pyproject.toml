@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "text2hex"
+version = "0.1.0"
+description = "A lightweight text to hexadecimal converter"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+text2hex = "text2hex.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
