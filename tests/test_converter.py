@@ -1,16 +1,21 @@
-text = "hello mr hex!!"
+# text = "hello mr hex!!"
 
-data = text.encode("utf-8")
+# data = text.encode("utf-8")
 
-print(data)
+# print(data)
 
-# working :
+# # working :
 
-input_user = str(input("enter your text: "))
+# input_user = str(input("enter your text: "))
 
-mr_hex = []
+# mr_hex = []
 
-for item in input_user:
-    mr_hex.append(item.encode("utf-8").hex())
+# for item in input_user:
+#     mr_hex.append(item.encode("utf-8").hex())
 
-print(mr_hex)
+# print(mr_hex)
+
+# another
+
+input_user2 = str(input("enter your text: "))
+print(input_user2.encode("utf-8").hex())
