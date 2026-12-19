@@ -18,10 +18,21 @@
 # another
 
 
+from typing_extensions import final
+
+
 def convert_hex(input_user2):
-    final_output = input_user2.encode("utf-8").hex()
-    return final_output
+    HEX_output = input_user2.encode("utf-8").hex()
+    return HEX_output
 
 
 result = convert_hex(input("enter your text: "))
 print(result)
+
+
+def convert_text(input_user1):
+    TEXT_output = bytes.fromhex(input_user1)
+    return TEXT_output.decode("utf-8")
+    
+result1 = convert_text(input("enter your text: "))
+print(result1)
