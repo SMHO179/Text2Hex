@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+src/text2hex/ __init__.py
+src/text2hex/cli.py
+src/text2hex/converter.py
+src/text2hex.egg-info/PKG-INFO
+src/text2hex.egg-info/SOURCES.txt
+src/text2hex.egg-info/dependency_links.txt
+src/text2hex.egg-info/entry_points.txt
+src/text2hex.egg-info/top_level.txt
+tests/test_converter.py

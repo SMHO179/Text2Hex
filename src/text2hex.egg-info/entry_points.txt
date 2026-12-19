@@ -1,0 +1,2 @@
+[console_scripts]
+text2hex = text2hex.cli:main
