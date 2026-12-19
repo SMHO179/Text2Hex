@@ -1,3 +1,6 @@
-def convert_hex(input_user2):
-    HEX_output = input_user2.encode("utf-8").hex()
-    return HEX_output
+def convert_hex(text):
+    return text.encode("utf-8").hex()
+
+
+def convert_text(hex_input):
+    return bytes.fromhex(hex_input).decode("utf-8")

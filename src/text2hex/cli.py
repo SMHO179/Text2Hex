@@ -1,6 +1,31 @@
-from text2hex.converter import convert_hex
+from text2hex.converter import convert_hex, convert_text
 
 
 def main():
-    result = input("enter your text: ")
-    print(convert_hex(result))
+    print("=== Text2Hex ===")
+    print("[1] Text to Hex")
+    print("[2] Hex to Text")
+    print("[0] Exit")
+
+    choice = input("\nChoose an option: ").strip()
+
+    if choice == "1":
+        text = input("Enter your text: ")
+        print("Hex:", convert_hex(text))
+
+    elif choice == "2":
+        hex_input = input("Enter your hex: ")
+        try:
+            print("Text:", convert_text(hex_input))
+        except (ValueError, UnicodeDecodeError):
+            print("Error: Invalid hexadecimal input.")
+
+    elif choice == "0":
+        print("Goodbye!")
+
+    else:
+        print("Invalid option!")
+
+
+if __name__ == "__main__":
+    main()
