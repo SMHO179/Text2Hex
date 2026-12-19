@@ -17,5 +17,11 @@
 
 # another
 
-input_user2 = str(input("enter your text: "))
-print(input_user2.encode("utf-8").hex())
+
+def convert_hex(input_user2):
+    final_output = input_user2.encode("utf-8").hex()
+    return final_output
+
+
+result = convert_hex(input("enter your text: "))
+print(result)
