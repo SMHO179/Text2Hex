@@ -27,5 +27,15 @@ def main():
         print("Invalid option!")
 
 
+def tui_main():
+    try:
+        from text2hex.tui import run
+    except ImportError:
+        print("The TUI requires the 'textual' package.")
+        print("Install it with: pip install 'text2hex[tui]'")
+        raise SystemExit(1)
+    run()
+
+
 if __name__ == "__main__":
     main()

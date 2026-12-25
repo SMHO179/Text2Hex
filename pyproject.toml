@@ -10,8 +10,12 @@ requires-python = ">=3.10"
 license = "MIT"
 dependencies = []
 
+[project.optional-dependencies]
+tui = ["textual>=0.60"]
+
 [project.scripts]
 text2hex = "text2hex.cli:main"
+text2hex-tui = "text2hex.cli:tui_main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
